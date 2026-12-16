@@ -1,0 +1,14 @@
+GÓC ÔN BÀI · GENERIC & SỞ HỮU TRÍ TUỆ
+
+1. Mở tệp index.html bằng Chrome, Edge hoặc trình duyệt khác.
+2. Vào Bài học để đọc chi tiết Bài 2 và Bài 3 theo giáo trình; dùng mục lục, ví dụ, mẹo nhớ và phần tự kiểm tra trong từng bài.
+3. Vào Luyện tập, chọn chủ đề và số câu, sau đó xem giải thích cho từng đáp án.
+4. Vào Mẹo ghi nhớ để ôn nhanh; vào Tài liệu gốc để mở 10 tệp PDF.
+
+Giữ nguyên các tệp index.html, app.js, data.js, detailed-lessons.js, style.css và thư mục tai-lieu khi di chuyển hoặc sao chép. Nếu dùng bản ZIP, hãy giải nén toàn bộ trước khi mở index.html.
+
+Tiến độ được lưu trên trình duyệt của thiết bị đang dùng; xóa dữ liệu trình duyệt có thể làm mất tiến độ. Website hoạt động không cần mạng; phông chữ trực tuyến có thể được thay bằng phông có sẵn khi ngoại tuyến.
+
+Khi triển khai bản công khai lên GitHub Pages, các PDF trong thư mục tai-lieu không được tải lên; trang chỉ hiển thị tên và số trang tham khảo. Workflow tự triển khai nằm ở .github/workflows/pages.yml. Trong GitHub, đặt Settings > Pages > Build and deployment > Source thành GitHub Actions.
+
+Nội dung được biên soạn để tự học từ bộ tài liệu đã cung cấp. Bài tập không phải đáp án chính thức, và các quy định được nhắc trong tài liệu có thể đã thay đổi.
